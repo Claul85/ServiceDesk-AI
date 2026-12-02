@@ -1,0 +1,9 @@
+id,entrada,esperado,obtenido,latencia_ms,estado,archivo_captura
+P01,texto conocido,intencion y recomendacion,,,,
+P02,imagen valida,categoria y probabilidad,,,,
+P03,texto + imagen,respuesta integrada,,,,
+P04,sin entrada,error comprensible,,,,
+P05,archivo invalido,rechazo controlado,,,,
+P06,API apagada,aviso no disponible,,,,
+P07,imagen ambigua,advertencia incertidumbre,,,,
+P08,URL externa,consulta completa externa,,,,
